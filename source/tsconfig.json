@@ -1,0 +1,28 @@
+{
+  "compilerOptions": {
+    "alwaysStrict": true,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitAny": true,
+    "noImplicitReturns": true,
+    "noImplicitThis": true,
+    "noPropertyAccessFromIndexSignature": true,
+    "noUnusedParameters": true,
+    "noUnusedLocals": true,
+    "resolveJsonModule": true,
+    "strict": true,
+    "module": "nodenext",
+    "declaration": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "preserveSymlinks": true,
+    "sourceMap": true,
+    "target": "ES2022",
+    "lib": ["es2023"],
+    "composite": false,
+    "strictBuiltinIteratorReturn": false,
+    "useDefineForClassFields": false,
+    "skipLibCheck": true,
+    "assumeChangesOnlyAffectDirectDependencies": true,
+  },
+  "ts-node": { "swc": true }
+}
